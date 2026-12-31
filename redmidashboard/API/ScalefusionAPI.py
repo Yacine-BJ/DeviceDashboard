@@ -1,7 +1,8 @@
+# import os
 # import requests
 #
 # intune_api_url = 'https://api.scalefusion.com/api/v1/devices.json'
-# bearer_token = '09bac36d5d054d838322aef82d5bc4cd'
+# bearer_token = os.environ['SCALEFUSION_API_TOKEN']
 # headers = {'Authorization': f'Token {bearer_token}'}
 #
 # response = requests.get(intune_api_url, headers=headers)
